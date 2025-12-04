@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">RFTG Luigi</string>
+
+    <!-- Menu principal -->
+    <string name="welcome_title">Bienvenue sur Luigi</string>
+    <string name="welcome_subtitle">Système de location de DVD - RFTG</string>
+    <string name="btn_clients">Liste des Clients</string>
+    <string name="btn_dvd">Catalogue DVD</string>
+    <string name="btn_commandes">Mes Commandes</string>
+    <string name="btn_quit">Quitter</string>
+
+    <!-- Clients -->
+    <string name="clients_title">Liste des Clients</string>
+    <string name="btn_add_client">Ajouter un Client</string>
+    <string name="client_name">Nom :</string>
+    <string name="client_firstname">Prénom :</string>
+    <string name="client_email">Email :</string>
+
+    <!-- DVD -->
+    <string name="dvd_title">Catalogue DVD</string>
+    <string name="dvd_search">Rechercher un DVD...</string>
+    <string name="dvd_name">Titre :</string>
+    <string name="dvd_year">Année :</string>
+    <string name="dvd_genre">Genre :</string>
+    <string name="dvd_director">Réalisateur :</string>
+    <string name="btn_rent">Louer</string>
+
+    <!-- Commandes -->
+    <string name="commandes_title">Mes Commandes</string>
+    <string name="btn_new_commande">Nouvelle Location</string>
+    <string name="commande_date">Date :</string>
+    <string name="commande_client">Client :</string>
+    <string name="commande_dvd">DVD :</string>
+    <string name="commande_status">Statut :</string>
+    <string name="btn_delete">Supprimer</string>
+    <string name="btn_modify">Modifier</string>
+
+    <!-- Messages -->
+    <string name="msg_loading">Chargement...</string>
+    <string name="msg_error">Erreur de chargement</string>
+    <string name="msg_success">Opération réussie</string>
+    <string name="msg_confirm_delete">Voulez-vous vraiment supprimer ?</string>
+    <string name="btn_yes">Oui</string>
+    <string name="btn_no">Non</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="btn_validate">Valider</string>
+</resources>
